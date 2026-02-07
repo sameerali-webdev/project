@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Macondo&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Macondo", cursive;
+}
+body{
+  /* background: #020617; */
+}
+header{
+    background: #000;
+    color: white;
+    
+  }
+  nav{
+    display: flex;
+    
+  }
+  nav .logo{
+    display: flex;
+    align-items: center;
+    width: 144px;
+    padding: 0 23px;
+  }
+  nav ul{
+  height: 58px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+nav ul li{
+    list-style: none;
+    padding: 0 23px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    font-weight: bold;
+    color: rgb(19, 58, 233);
+}
+.search{
+  display: flex;
+  align-items: center;
+}
+.search input{
+  height: 33px;
+  width: 600px;
+  border-radius: 5px;
+  margin: 0px 12px 0 88px;;
+
+}
+.search img{
+  position: absolute;
+  right: 395px;
+  width: 20px;
+  height: 20px;
+}
+.search img:hover{
+  cursor: pointer;
+}
+
+.container{
+  min-height: calc(100vh - 58px - 10vh);
+}
+.images{
+  display: flex;
+justify-content: center;
+}
+.images img{
+  width: 60vw;
+  height: 300px;
+}
+.card img{
+  height: 200px;
+  width: 200px;
+}
+.card{
+  max-width: 91vw;
+  margin: auto;
+}
+.card h2{
+  margin: 30px 0;
+  text-align: center;
+}
+.card-items{
+  display: inline-flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 12vw;
+  margin: 0 45px;
+}
+footer {
+  background: #000;
+  color: white;
+  height: 10vh;
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}

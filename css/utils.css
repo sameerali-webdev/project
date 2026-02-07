@@ -1,0 +1,22 @@
+.flex-all-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+  background: rgb(19, 58, 233);
+  color: white;
+  border: none;
+  height: 33px;
+  width: 100px;
+  border-radius: 5px;
+}
+.btn:hover{
+  cursor: pointer;
+  background: rgb(19, 58, 233);
+  color: white;
+  font-weight: bold;
+}
+.text-center{
+  text-align: center;
+}
